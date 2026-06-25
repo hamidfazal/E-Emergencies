@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endocrine Emergencies – Dr. Hamid Fazal's Clinical Endocrinology & Metabolic Medicine Series</title>
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f5f9fe;
+            color: #1a2a3a;
+            line-height: 1.8;
+            padding: 0 20px 40px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #ffffff;
+            box-shadow: 0 20px 60px rgba(10, 40, 80, 0.08);
+            border-radius: 24px;
+            padding: 40px 50px 30px;
+            margin-top: 30px;
+        }
+
+        /* ===== TYPOGRAPHY ===== */
+        h1,
+        h2,
+        h3,
+        h4,
+        .hero-title,
+        .series-tagline {
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+            color: #0b2b4a;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            margin-bottom: 0.25rem;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-top: 2.2rem;
+            margin-bottom: 0.8rem;
+            border-bottom: 3px solid #d9e8f5;
+            padding-bottom: 0.4rem;
+            color: #0b2b4a;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-top: 1.8rem;
+            margin-bottom: 0.6rem;
+            color: #1a4b6d;
+        }
+
+        h4 {
+            font-size: 1.2rem;
+            margin-top: 1.2rem;
+            margin-bottom: 0.4rem;
+            color: #1a4b6d;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        a {
+            color: #1a6b9e;
+            text-decoration: none;
+            border-bottom: 1px dotted #b0cfe0;
+        }
+
+        a:hover {
+            border-bottom: 2px solid #1a6b9e;
+        }
+
+        ul,
+        ol {
+            margin: 0.8rem 0 1.2rem 1.8rem;
+        }
+
+        li {
+            margin-bottom: 0.4rem;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(145deg, #e8f0fa 0%, #d4e4f2 100%);
+            border-radius: 20px;
+            padding: 40px 48px 32px;
+            margin-bottom: 36px;
+            border-left: 8px solid #1a6b9e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(26, 107, 158, 0.06) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .series-brand {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #1a6b9e;
+            font-weight: 700;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin-bottom: 6px;
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #0b2b4a;
+            line-height: 1.15;
+            margin-bottom: 0.3rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #1a4b6d;
+            font-weight: 400;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin-bottom: 0.4rem;
+        }
+
+        .hero-tagline {
+            font-size: 1.1rem;
+            color: #2a5a7a;
+            font-style: italic;
+            border-top: 1px solid rgba(26, 107, 158, 0.2);
+            padding-top: 14px;
+            margin-top: 10px;
+            font-family: 'Georgia', serif;
+        }
+
+        /* ===== AUTHOR PROFILE CARD ===== */
+        .author-card {
+            background: #f0f6fd;
+            border-radius: 18px;
+            padding: 28px 32px;
+            margin: 30px 0 36px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 28px;
+            border: 1px solid #e0ecf7;
+            box-shadow: 0 4px 16px rgba(10, 40, 80, 0.04);
+        }
+
+        .author-avatar {
+            flex: 0 0 110px;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #ffffff;
+            box-shadow: 0 4px 14px rgba(0, 20, 40, 0.12);
+            background: #d9e8f5;
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .author-info {
+            flex: 1;
+            min-width: 220px;
+        }
+
+        .author-name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #0b2b4a;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin-bottom: 0.1rem;
+        }
+
+        .author-credentials {
+            font-size: 1rem;
+            color: #1a6b9e;
+            font-weight: 500;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin-bottom: 0.3rem;
+        }
+
+        .author-bio {
+            font-size: 0.98rem;
+            color: #1a3a4a;
+            margin-bottom: 0.6rem;
+            line-height: 1.6;
+        }
+
+        .author-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px 10px;
+            margin: 6px 0 8px;
+        }
+
+        .badge {
+            background: #ffffff;
+            border: 1px solid #b8d4e8;
+            border-radius: 40px;
+            padding: 4px 16px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #1a4b6d;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .badge-primary {
+            background: #1a6b9e;
+            border-color: #1a6b9e;
+            color: #ffffff;
+        }
+
+        .author-quote {
+            font-style: italic;
+            color: #2a5a7a;
+            font-size: 1rem;
+            border-left: 4px solid #1a6b9e;
+            padding-left: 18px;
+            margin-top: 6px;
+            font-family: 'Georgia', serif;
+        }
+
+        /* ===== LEARNING OBJECTIVES ===== */
+        .objectives-box {
+            background: #f0f6fd;
+            border-radius: 16px;
+            padding: 24px 32px;
+            margin: 24px 0 28px;
+            border-left: 6px solid #1a6b9e;
+        }
+
+        .objectives-box h3 {
+            margin-top: 0;
+            color: #0b2b4a;
+        }
+
+        .objectives-box ul {
+            margin-bottom: 0;
+        }
+
+        /* ===== CARDS & BOXES ===== */
+        .card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 24px 28px;
+            margin: 20px 0;
+            border: 1px solid #e0ecf7;
+            box-shadow: 0 4px 16px rgba(10, 40, 80, 0.04);
+            transition: box-shadow 0.2s ease, transform 0.1s ease;
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 32px rgba(10, 40, 80, 0.08);
+            transform: translateY(-2px);
+        }
+
+        .card h3,
+        .card h4 {
+            margin-top: 0;
+        }
+
+        .clinical-pearl {
+            background: #eaf5f0;
+            border-left: 6px solid #1f8a6b;
+            border-radius: 12px;
+            padding: 20px 26px;
+            margin: 18px 0;
+        }
+
+        .clinical-pearl strong {
+            color: #0f5a44;
+        }
+
+        .highlight-box {
+            background: #fcf8e8;
+            border-left: 6px solid #d4a02b;
+            border-radius: 12px;
+            padding: 20px 26px;
+            margin: 18px 0;
+        }
+
+        .highlight-box strong {
+            color: #8a6a1a;
+        }
+
+        .emergency-box {
+            background: #fef0ed;
+            border-left: 6px solid #c0392b;
+            border-radius: 12px;
+            padding: 20px 26px;
+            margin: 18px 0;
+        }
+
+        .emergency-box strong {
+            color: #a93226;
+        }
+
+        .pitfalls-box {
+            background: #fdf2f2;
+            border-left: 6px solid #b03a3a;
+            border-radius: 12px;
+            padding: 20px 26px;
+            margin: 18px 0;
+        }
+
+        .pitfalls-box strong {
+            color: #7a2a2a;
+        }
+
+        .take-home-box {
+            background: #e8f0fa;
+            border-radius: 16px;
+            padding: 24px 32px;
+            margin: 28px 0;
+            border: 2px solid #b8d4e8;
+        }
+
+        .take-home-box h3 {
+            margin-top: 0;
+            color: #0b2b4a;
+        }
+
+        .take-home-box ul {
+            margin-bottom: 0;
+        }
+
+        .take-home-box li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* ===== TABLES ===== */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 18px 0 24px;
+            border-radius: 14px;
+            border: 1px solid #e0ecf7;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            background: #ffffff;
+        }
+
+        th {
+            background: #dce8f5;
+            color: #0b2b4a;
+            font-weight: 700;
+            padding: 12px 16px;
+            text-align: left;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            border-bottom: 2px solid #b8d4e8;
+        }
+
+        td {
+            padding: 11px 16px;
+            border-bottom: 1px solid #e8f0f8;
+            vertical-align: top;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background: #f5faff;
+        }
+
+        /* ===== ALGORITHM / FLOWCHART ===== */
+        .algorithm-flow {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin: 20px 0 24px;
+            padding: 16px 20px;
+            background: #f5faff;
+            border-radius: 16px;
+            border: 1px solid #d9e8f5;
+        }
+
+        .flow-step {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #ffffff;
+            padding: 12px 20px;
+            border-radius: 12px;
+            border-left: 5px solid #1a6b9e;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+        }
+
+        .flow-step .step-num {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #1a6b9e;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-width: 32px;
+        }
+
+        .flow-step .step-content {
+            flex: 1;
+        }
+
+        .flow-arrow {
+            text-align: center;
+            font-size: 1.6rem;
+            color: #8aafc9;
+            line-height: 1;
+            margin: -2px 0;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 900px) {
+            .container {
+                padding: 24px 24px 20px;
+            }
+
+            .hero {
+                padding: 28px 24px 24px;
+            }
+
+            .hero-title {
+                font-size: 2.4rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            h1 {
+                font-size: 2.2rem;
+            }
+
+            h2 {
+                font-size: 1.7rem;
+            }
+
+            .author-card {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 22px;
+            }
+
+            .author-avatar {
+                flex: 0 0 90px;
+                width: 90px;
+                height: 90px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 0 10px 30px;
+            }
+
+            .container {
+                padding: 16px 14px 16px;
+                border-radius: 16px;
+                margin-top: 16px;
+            }
+
+            .hero {
+                padding: 20px 16px 18px;
+                border-left-width: 5px;
+            }
+
+            .hero-title {
+                font-size: 1.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 0.95rem;
+            }
+
+            .hero-tagline {
+                font-size: 0.95rem;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            h2 {
+                font-size: 1.4rem;
+            }
+
+            h3 {
+                font-size: 1.2rem;
+            }
+
+            .author-card {
+                padding: 18px;
+                gap: 16px;
+            }
+
+            .author-name {
+                font-size: 1.3rem;
+            }
+
+            .badge {
+                font-size: 0.65rem;
+                padding: 3px 12px;
+            }
+
+            .card {
+                padding: 16px 18px;
+            }
+
+            .objectives-box,
+            .take-home-box {
+                padding: 16px 18px;
+            }
+
+            .clinical-pearl,
+            .highlight-box,
+            .emergency-box,
+            .pitfalls-box {
+                padding: 14px 16px;
+            }
+
+            .flow-step {
+                flex-wrap: wrap;
+                padding: 10px 14px;
+            }
+
+            .flow-step .step-num {
+                min-width: 28px;
+                font-size: 1rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            th,
+            td {
+                padding: 8px 10px;
+            }
+
+            .algorithm-flow {
+                padding: 10px 12px;
+            }
+        }
+
+        /* ===== FOOTER ===== */
+        .series-footer {
+            margin-top: 48px;
+            padding-top: 28px;
+            border-top: 2px solid #d9e8f5;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #3a5a7a;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        .series-footer strong {
+            color: #0b2b4a;
+        }
+
+        .series-footer .footer-brand {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: #1a6b9e;
+            font-weight: 700;
+        }
+
+        /* ===== MISC ===== */
+        .text-muted {
+            color: #4a6a8a;
+        }
+
+        .text-small {
+            font-size: 0.9rem;
+        }
+
+        .mt-0 {
+            margin-top: 0;
+        }
+
+        .mb-0 {
+            margin-bottom: 0;
+        }
+
+        .gap-2 {
+            gap: 0.5rem;
+        }
+
+        .flex-wrap {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .inline-badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 10px;
+            margin: 6px 0;
+        }
+
+        /* smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- ===== HERO ===== -->
+        <header class="hero">
+            <div class="series-brand">Dr. Hamid Fazal · Clinical Endocrinology &amp; Metabolic Medicine Series</div>
+            <h1 class="hero-title">Endocrine Emergencies</h1>
+            <div class="hero-subtitle">Diabetic Ketoacidosis · Hyperosmolar Hyperglycemic State · Severe Hypoglycemia · Thyroid Storm · Myxedema Coma · Adrenal Crisis · Hypercalcemic Crisis · Pituitary Apoplexy</div>
+            <div class="hero-tagline">“Understanding Hormonal and Metabolic Disorders Through Clinical Reasoning, Evidence, and Compassionate Care”</div>
+        </header>
+
+        <!-- ===== AUTHOR PROFILE ===== -->
+        <section class="author-card">
+            <div class="author-avatar">
+                <img src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal">
+            </div>
+            <div class="author-info">
+                <div class="author-name">Dr. Hamid Fazal</div>
+                <div class="author-credentials">MBBS, MD, ECFMG Certified, PGD (Nutrition)</div>
+                <div class="author-bio">
+                    Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Endocrinology, Metabolic Medicine, Clinical Nutrition, Neuropsychiatry, Cognitive Aging, Dementia, Chronic Kidney Disease, Dialysis Care, and Medical Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based practice, and compassionate patient-centered care. Through this series, he aims to bridge theoretical knowledge with practical medicine, helping learners understand not only what clinicians do, but why they make decisions.
+                </div>
+                <div class="author-badges">
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge">Endocrinology</span>
+                    <span class="badge">Metabolic Medicine</span>
+                    <span class="badge">Diabetes Care</span>
+                    <span class="badge">Clinical Nutrition</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                    <span class="badge">CKD &amp; Dialysis Care</span>
+                    <span class="badge">Community Mental Health</span>
+                </div>
+                <div class="author-quote">“Understanding hormonal and metabolic disorders through clinical reasoning, evidence, and compassionate care.”</div>
+            </div>
+        </section>
+
+        <!-- ===== LEARNING OBJECTIVES ===== -->
+        <section class="objectives-box">
+            <h3>Learning Objectives</h3>
+            <ul>
+                <li>Recognise the presenting features and diagnostic criteria for the major endocrine emergencies.</li>
+                <li>Understand the pathophysiology that drives clinical manifestations and guides urgent management.</li>
+                <li>Develop a systematic, evidence-based approach to initial assessment, resuscitation, and definitive treatment.</li>
+                <li>Identify common diagnostic pitfalls and learn how to avoid them at the bedside.</li>
+                <li>Apply clinical reasoning to differentiate between overlapping endocrine crises and initiate appropriate therapy without delay.</li>
+            </ul>
+        </section>
+
+        <!-- ===== INTRODUCTION ===== -->
+        <section>
+            <h2>Clinical Introduction</h2>
+            <p><em>“The crash call comes at 3 AM. The patient is confused, tachypnoeic, and hypotensive. Her blood glucose reads ‘HI’ on the meter. A young man is brought in obtunded, wearing a MedicAlert bracelet that says ‘Addison’s disease’. A post-operative patient spikes a fever, becomes agitated, and develops atrial fibrillation with rapid ventricular response.”</em></p>
+            <p>Endocrine emergencies are among the most dramatic and time-sensitive presentations in acute medicine. They demand rapid pattern recognition, a solid grasp of underlying physiology, and decisive action. Unlike many medical crises, endocrine emergencies are often reversible if identified and managed promptly—yet they are frequently missed or mismanaged because their presentations can be subtle, non-specific, or masked by concurrent illness.</p>
+            <p>In this chapter, we walk through the eight cornerstone endocrine emergencies that every clinician must master. We will focus on the <strong>why</strong>—why the patient looks the way they do, why the labs show what they show, and why our therapeutic choices matter. This is bedside endocrinology at its most urgent and most rewarding.</p>
+        </section>
+
+        <!-- ===== PHYSIOLOGY REVIEW ===== -->
+        <section>
+            <h2>Clinically Relevant Physiology</h2>
+            <p>Before we dive into each emergency, let us ground ourselves in the physiological axes that are under threat. The endocrine system maintains homeostasis through tightly regulated feedback loops. When these loops are disrupted—either by absolute hormone deficiency, extreme excess, or metabolic derangement—the body decompensates rapidly.</p>
+            <ul>
+                <li><strong>Glucose homeostasis:</strong> Insulin and counter-regulatory hormones (glucagon, cortisol, catecholamines, growth hormone) maintain blood glucose within a narrow range. DKA and HHS represent extremes of insulin deficiency and counter-regulatory excess; severe hypoglycemia is the mirror-image failure of glucose counter-regulation.</li>
+                <li><strong>Thyroid axis:</strong> Thyroid hormone modulates metabolic rate, thermoregulation, and cardiovascular function. Thyroid storm is a hypermetabolic state driven by excessive thyroid hormone; myxedema coma is the profound hypothyroid counterpart with multi-organ depression.</li>
+                <li><strong>Adrenal axis:</strong> Cortisol and aldosterone are essential for vascular tone, glucose metabolism, and electrolyte balance. Adrenal crisis occurs when the adrenal cortex fails to meet stress demands, leading to circulatory collapse and shock.</li>
+                <li><strong>Calcium homeostasis:</strong> Parathyroid hormone (PTH), vitamin D, and calcitonin regulate serum calcium. Hypercalcemic crisis results from severe hypercalcaemia—most often from primary hyperparathyroidism or malignancy—causing neurological, renal, and cardiac dysfunction.</li>
+                <li><strong>Pituitary–adrenal–gonadal axis:</strong> Pituitary apoplexy is haemorrhagic or ischaemic infarction of the pituitary gland, often in the setting of a pre-existing adenoma, leading to acute pan-hypopituitarism and potential mass effect.</li>
+            </ul>
+            <p>Understanding these axes is not just academic—it directly informs why we give insulin and fluids in DKA, why we administer levothyroxine and glucocorticoids in myxedema coma, and why we start with IV calcium and fluids in hypercalcaemic crisis.</p>
+        </section>
+
+        <!-- ===== EPIDEMIOLOGY & RISK FACTORS ===== -->
+        <section>
+            <h2>Epidemiology and Risk Factors</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Emergency</th><th>Key Risk Factors</th><th>Incidence / Prevalence</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>DKA</td><td>Type 1 diabetes (most common), insulin omission, infection, new-onset diabetes, stress, pregnancy</td><td>~5–10% of T1DM admissions per year</td></tr>
+                        <tr><td>HHS</td><td>Type 2 diabetes (especially elderly), infection, stroke, MI, medications (steroids, diuretics), poor fluid intake</td><td>Less common than DKA; higher mortality (~10–15%)</td></tr>
+                        <tr><td>Severe Hypoglycaemia</td><td>Insulin/oral hypoglycaemics, missed meals, renal impairment, excessive alcohol, exercise</td><td>~1–5% of T1DM per year; ~0.5% of T2DM</td></tr>
+                        <tr><td>Thyroid Storm</td><td>Graves’ disease (most common), toxic multinodular goitre, infection, surgery, trauma, amiodarone</td><td>Rare (~1% of thyrotoxicosis); high mortality without treatment</td></tr>
+                        <tr><td>Myxedema Coma</td><td>Long-standing hypothyroidism, cold exposure, infection, sedatives, myocardial infarction, stroke</td><td>Very rare; elderly females most affected</td></tr>
+                        <tr><td>Adrenal Crisis</td><td>Primary adrenal insufficiency (Addison’s), secondary adrenal insufficiency (pituitary), steroid withdrawal, sepsis, trauma, surgery</td><td>~5–10% of adrenal insufficiency patients per year</td></tr>
+                        <tr><td>Hypercalcaemic Crisis</td><td>Primary hyperparathyroidism, malignancy (breast, lung, myeloma), vitamin D toxicity, sarcoidosis</td><td>~0.5–1% of hypercalcaemia cases</td></tr>
+                        <tr><td>Pituitary Apoplexy</td><td>Pituitary adenoma (especially macroadenoma), pregnancy (Sheehan’s), trauma, hypertension, anticoagulation</td><td>Rare; male preponderance (3:1)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== PATHOPHYSIOLOGY ===== -->
+        <section>
+            <h2>Pathophysiology: The Unifying Mechanisms</h2>
+            <p>While each emergency has its own distinct trigger, they share common pathophysiological themes: <strong>hormone excess or deficiency, metabolic decompensation, and multi-organ dysfunction</strong>. Let us examine each.</p>
+
+            <h3>Diabetic Ketoacidosis (DKA)</h3>
+            <p>Absolute or relative insulin deficiency, combined with elevated counter-regulatory hormones (glucagon, catecholamines, cortisol, growth hormone), leads to increased hepatic gluconeogenesis and glycogenolysis, unchecked lipolysis, and ketogenesis. The resulting hyperglycaemia causes osmotic diuresis with profound fluid and electrolyte loss. Ketone bodies (β-hydroxybutyrate, acetoacetate) produce a metabolic acidosis that overwhelms the bicarbonate buffer system. The patient becomes dehydrated, acidotic, and often tachypnoeic (Kussmaul respiration) as the lungs attempt to compensate.</p>
+            <p><strong>Why the patient feels unwell:</strong> The hyperosmolar state pulls water from cells, causing intracellular dehydration and cerebral dysfunction. Acidosis impairs myocardial contractility and peripheral vasodilation. Nausea and vomiting are common due to gastroparesis and acidosis.</p>
+
+            <h3>Hyperosmolar Hyperglycemic State (HHS)</h3>
+            <p>HHS shares insulin deficiency with DKA, but there is sufficient insulin to suppress lipolysis and ketogenesis, so ketosis is minimal. The predominant feature is extreme hyperglycaemia (often &gt;600 mg/dL) with profound hyperosmolarity (effective serum osmolality &gt;320 mOsm/kg). The osmotic diuresis leads to massive fluid loss—often exceeding 10 litres—without the acidotic drive of DKA. The patient is dehydrated, confused, and at high risk of thrombosis and cerebral oedema.</p>
+
+            <h3>Severe Hypoglycaemia</h3>
+            <p>The brain is exquisitely dependent on glucose. When blood glucose falls below 50–60 mg/dL, neuroglycopenia impairs cognitive function, leading to confusion, stupor, and eventually seizure or coma. The autonomic response (adrenaline, glucagon) causes sweating, tremor, and palpitations—but this can be blunted in patients with recurrent hypoglycaemia (hypoglycaemia-associated autonomic failure).</p>
+
+            <h3>Thyroid Storm</h3>
+            <p>Thyroid storm represents an acute surge of unbound thyroid hormones, often triggered by a stressor in a patient with underlying hyperthyroidism. The excess hormone amplifies β-adrenergic receptor sensitivity, causing tachycardia, fever, and high-output cardiac failure. The hypermetabolic state increases oxygen consumption and heat production, leading to decompensation of the cardiovascular and nervous systems.</p>
+
+            <h3>Myxedema Coma</h3>
+            <p>Severe, prolonged hypothyroidism leads to reduced metabolic rate, impaired thermogenesis, and decreased cardiac output. The patient becomes hypothermic, bradycardic, and hypotensive. Hypothyroidism also impairs cerebral function and blunts the response to infection. The condition is often precipitated by cold exposure, infection, or sedative drugs that further suppress respiration and consciousness.</p>
+
+            <h3>Adrenal Crisis</h3>
+            <p>Acute glucocorticoid and/or mineralocorticoid deficiency leads to hypotension, shock, and electrolyte imbalance. Cortisol is essential for vascular tone and gluconeogenesis; aldosterone regulates sodium and potassium balance. Without these, the patient develops refractory hypotension, hyponatraemia, hyperkalaemia, and hypoglycaemia. The classic presentation includes fever, nausea, vomiting, and abdominal pain—often mistaken for an acute abdomen.</p>
+
+            <h3>Hypercalcaemic Crisis</h3>
+            <p>Serum calcium &gt;14 mg/dL (or &gt;3.5 mmol/L) impairs renal tubular function (polyuria, dehydration), alters cardiac conduction (shortened QT, arrhythmias), and depresses neurological function (confusion, stupor, coma). The combination of polyuria and vomiting exacerbates dehydration, leading to a downward spiral of worsening hypercalcaemia.</p>
+
+            <h3>Pituitary Apoplexy</h3>
+            <p>Acute infarction or haemorrhage into a pituitary adenoma causes sudden expansion of the sellar contents. This can compress the optic chiasm (bitemporal hemianopia) and cavernous sinus (cranial nerve palsies, especially III, IV, VI). The acute loss of pituitary function (pan-hypopituitarism) leads to adrenal crisis and hypothyroidism, compounding the clinical picture.</p>
+        </section>
+
+        <!-- ===== CLINICAL PRESENTATION ===== -->
+        <section>
+            <h2>Clinical Presentation: Bedside Clues</h2>
+            <p>Recognising the pattern is the first step to saving a life. Here is what you will see—and why.</p>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Emergency</th><th>Classic Presentation</th><th>Key Bedside Clues</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>DKA</td><td>Polyuria, polydipsia, weight loss, nausea, vomiting, abdominal pain, tachypnoea, confusion</td><td>Kussmaul breathing, fruity breath (acetone), tachycardia, dry mucous membranes</td></tr>
+                        <tr><td>HHS</td><td>Profound dehydration, confusion or coma, no significant acidosis, often elderly</td><td>Extreme thirst, dry skin, sunken eyes, neurological depression, no Kussmaul breathing</td></tr>
+                        <tr><td>Severe Hypoglycaemia</td><td>Sudden confusion, agitation, sweating, palpitations, seizure, coma</td><td>Pallor, diaphoresis, tachycardia, neuroglycopenic symptoms, rapid improvement after glucose</td></tr>
+                        <tr><td>Thyroid Storm</td><td>Fever, tachycardia, agitation, tremors, nausea, vomiting, diarrhoea, heart failure</td><td>High fever (&gt;38.5°C), tachycardia out of proportion to fever, goitre, exophthalmos, warm moist skin</td></tr>
+                        <tr><td>Myxedema Coma</td><td>Hypothermia, bradycardia, hypotension, lethargy, stupor, hypoventilation</td><td>Periorbital oedema, macroglossia, coarse skin, delayed reflexes, hypothermia</td></tr>
+                        <tr><td>Adrenal Crisis</td><td>Shock, fever, nausea, vomiting, abdominal pain, confusion, hyperpigmentation (chronic)</td><td>Refractory hypotension, hyponatraemia, hyperkalaemia, hypoglycaemia, hyperpigmented skin creases</td></tr>
+                        <tr><td>Hypercalcaemic Crisis</td><td>Lethargy, confusion, nausea, vomiting, polyuria, polydipsia, constipation</td><td>Dehydration, altered mental status, short QT interval, band keratopathy, bony tenderness</td></tr>
+                        <tr><td>Pituitary Apoplexy</td><td>Sudden severe headache, visual disturbance, ophthalmoplegia, nausea, hypotension</td><td>Bitemporal hemianopia, diplopia, ptosis, altered consciousness, signs of adrenal insufficiency</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="clinical-pearl">
+                <strong>Clinical Pearl:</strong> In DKA, the abdominal pain can mimic an acute surgical abdomen. However, it is typically diffuse, without guarding or rebound. Always consider DKA in any diabetic patient with abdominal pain and acidosis—do not rush to the operating theatre without checking a blood gas and ketones.
+            </div>
+        </section>
+
+        <!-- ===== CLINICAL REASONING ===== -->
+        <section>
+            <h2>Clinical Reasoning: Thinking Like a Consultant</h2>
+            <p>The experienced clinician does not just list symptoms—they build a story. When you see a patient with possible endocrine emergency, your mind should run a rapid differential based on the <strong>physiological state</strong> of the patient.</p>
+            <ul>
+                <li><strong>Is the patient hyper- or hypo-metabolic?</strong> Fever, tachycardia, and agitation point toward thyroid storm or DKA. Hypothermia, bradycardia, and lethargy suggest myxedema coma or severe hypoglycaemia.</li>
+                <li><strong>What is the volume status?</strong> Profound dehydration with hyperglycaemia suggests DKA or HHS. Hypotension with fever and vomiting—think adrenal crisis or sepsis (or both).</li>
+                <li><strong>What is the mental status?</strong> Confusion with hyperglycaemia → DKA/HHS. Confusion with hypoglycaemia → neuroglycopenia. Sudden headache and visual change → pituitary apoplexy.</li>
+                <li><strong>What do the basic labs tell you?</strong> A high anion gap acidosis with hyperglycaemia and ketones → DKA. Very high glucose with near-normal pH → HHS. Hyponatraemia and hyperkalaemia with hypotension → adrenal crisis. Hypercalcaemia with confusion → hypercalcaemic crisis.</li>
+            </ul>
+            <div class="highlight-box">
+                <strong>Diagnostic Trap:</strong> Do not assume that an elevated blood glucose rules out hypoglycaemia—the patient may have taken insulin and then not eaten, or may have a delayed counter-regulatory response. Always check a fingerstick glucose and treat immediately if low.
+            </div>
+            <p>In the emergency setting, <strong>treat the diagnosis you suspect</strong> while you confirm it. Start IV fluids, give glucose if hypoglycaemic, administer antibiotics if infection is suspected, and consult endocrinology early. The most dangerous mistake is to delay treatment while awaiting confirmatory tests.</p>
+        </section>
+
+        <!-- ===== DIFFERENTIAL DIAGNOSIS ===== -->
+        <section>
+            <h2>Differential Diagnosis</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Emergency</th><th>Differential</th><th>Distinguishing Features</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>DKA</td><td>HHS, alcoholic ketoacidosis, starvation ketoacidosis, salicylate poisoning, sepsis</td><td>DKA has significant acidosis (pH &lt;7.3) with ketones; HHS has pH &gt;7.3; alcoholic ketoacidosis has normal glucose</td></tr>
+                        <tr><td>HHS</td><td>DKA, hyperglycaemia with sepsis, stroke, uraemia</td><td>Extreme hyperglycaemia (&gt;600 mg/dL), high osmolality, minimal ketosis, elderly patient</td></tr>
+                        <tr><td>Severe Hypoglycaemia</td><td>Alcohol intoxication, sepsis, hepatic failure, adrenal insufficiency, insulinoma</td><td>Low glucose on fingerstick, rapid response to IV glucose, history of diabetes or insulin use</td></tr>
+                        <tr><td>Thyroid Storm</td><td>Sepsis, neuroleptic malignant syndrome, pheochromocytoma, cocaine toxicity</td><td>Goitre, exophthalmos, low TSH, high free T4/T3, history of hyperthyroidism</td></tr>
+                        <tr><td>Myxedema Coma</td><td>Sepsis, hypothermia of other causes, drug overdose, stroke, hypothyroidism</td><td>Very low T4, high TSH, characteristic physical findings, hypothermia</td></tr>
+                        <tr><td>Adrenal Crisis</td><td>Sepsis, cardiogenic shock, hypovolaemia, gastrointestinal bleed, pancreatitis</td><td>Hyponatraemia, hyperkalaemia, hypoglycaemia, hyperpigmentation, refractory hypotension</td></tr>
+                        <tr><td>Hypercalcaemic Crisis</td><td>Pancreatitis, renal failure, malignancy, sarcoidosis, vitamin D toxicity</td><td>Very high calcium (&gt;14 mg/dL), low or normal PTH (malignancy) or high PTH (hyperparathyroidism)</td></tr>
+                        <tr><td>Pituitary Apoplexy</td><td>Subarachnoid haemorrhage, meningitis, cavernous sinus thrombosis, migraine with aura</td><td>Acute headache + visual field defect + ophthalmoplegia + adrenal insufficiency</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== DIAGNOSTIC APPROACH ===== -->
+        <section>
+            <h2>Diagnostic Approach</h2>
+            <p>The diagnostic workup must be swift and targeted. In an endocrine emergency, you are often diagnosing and treating simultaneously.</p>
+
+            <h3>Initial Assessment</h3>
+            <ul>
+                <li><strong>ABCs:</strong> Airway, Breathing, Circulation—secure the airway if GCS &lt;8, give oxygen, and obtain IV access.</li>
+                <li><strong>Fingerstick glucose:</strong> This is the single most important rapid test. Treat hypoglycaemia immediately if &lt;70 mg/dL.</li>
+                <li><strong>Basic labs:</strong> Serum electrolytes, BUN, creatinine, glucose, calcium, magnesium, phosphate, CBC, blood cultures, lactate, ABG/VBG, β-hydroxybutyrate, serum osmolality.</li>
+                <li><strong>Hormonal assays:</strong> TSH, free T4, cortisol (baseline and after ACTH if needed), PTH, vitamin D, and if pituitary apoplexy is suspected, a pituitary panel (LH, FSH, TSH, ACTH, GH, prolactin).</li>
+                <li><strong>ECG:</strong> Look for arrhythmias, prolonged QT, short QT (hypercalcaemia), or ischaemic changes.</li>
+                <li><strong>Imaging:</strong> CXR (infection, heart failure), CT head (pituitary apoplexy, stroke), and in adrenal crisis, a CT abdomen may reveal adrenal haemorrhage or infiltration.</li>
+            </ul>
+
+            <h3>Dynamic Testing</h3>
+            <p>In adrenal crisis, the short ACTH stimulation test (250 µg cosyntropin IV) is the gold standard to confirm adrenal insufficiency. However, in an emergency, do not wait—start hydrocortisone immediately and test later.</p>
+            <p>For thyroid storm, the diagnosis is clinical; confirm with TSH, free T4, and free T3. The Burch-Wartofsky score helps quantify severity.</p>
+
+            <div class="clinical-pearl">
+                <strong>Pearl:</strong> In suspected adrenal crisis, <em>do not delay steroids for the ACTH stimulation test</em>. The test can be performed after steroids are started (using serum cortisol levels drawn before the dose), but the priority is to treat the crisis.
+            </div>
+        </section>
+
+        <!-- ===== SEVERITY ASSESSMENT ===== -->
+        <section>
+            <h2>Severity Assessment and Risk Stratification</h2>
+            <p>Several scoring systems aid in assessing severity and guiding disposition.</p>
+            <ul>
+                <li><strong>DKA:</strong> Severity is graded by pH (mild: 7.25–7.30, moderate: 7.0–7.24, severe: &lt;7.0), anion gap, and mental status. Severe DKA with pH &lt;7.0 or GCS &lt;12 warrants ICU admission.</li>
+                <li><strong>HHS:</strong> Effective serum osmolality &gt;320 mOsm/kg, GCS &lt;14, and comorbidities (e.g., renal failure, sepsis) indicate high risk. Mortality rises with osmolality &gt;350 mOsm/kg.</li>
+                <li><strong>Thyroid Storm:</strong> The Burch-Wartofsky score (or the Japanese Thyroid Association criteria) helps confirm the diagnosis. A score &gt;45 indicates storm; 25–44 suggests impending storm.</li>
+                <li><strong>Adrenal Crisis:</strong> The presence of refractory hypotension, hyponatraemia &lt;130 mmol/L, and hyperkalaemia &gt;5.5 mmol/L signals a severe crisis requiring intensive care.</li>
+                <li><strong>Hypercalcaemic Crisis:</strong> Serum calcium &gt;14 mg/dL (3.5 mmol/L) with altered mental status or renal dysfunction is a medical emergency.</li>
+                <li><strong>Pituitary Apoplexy:</strong> The presence of visual compromise, neurological deficits, or haemodynamic instability dictates urgent surgical or medical intervention.</li>
+            </ul>
+            <p>Risk stratification guides the level of monitoring—ICU, high-dependency, or ward—and the intensity of therapy.</p>
+        </section>
+
+        <!-- ===== MANAGEMENT ===== -->
+        <section>
+            <h2>Management Approach</h2>
+            <p>Management is organised around the core principles of endocrine emergency care: <strong>stabilise, diagnose, replace, and monitor</strong>.</p>
+
+            <h3>Diabetic Ketoacidosis (DKA)</h3>
+            <ul>
+                <li><strong>Fluid resuscitation:</strong> 1–2 L of 0.9% saline in the first hour, then 250–500 mL/h based on hydration status. Switch to 0.45% saline when glucose falls below 250 mg/dL.</li>
+                <li><strong>Insulin therapy:</strong> IV regular insulin at 0.1 U/kg/hour (or 0.14 U/kg IV bolus then 0.1 U/kg/hour). Keep insulin infusion running until ketoacidosis resolves.</li>
+                <li><strong>Potassium replacement:</strong> Start when K+ &lt;5.3 mEq/L. Add 20–40 mEq/L to IV fluids; if K+ is very low, hold insulin and replace potassium first.</li>
+                <li><strong>Bicarbonate:</strong> Reserved for pH &lt;6.9 with severe cardiovascular compromise; only 100–150 mEq in 1–2 hours.</li>
+                <li><strong>Monitor:</strong> Hourly glucose, electrolytes every 2–4 hours, pH and ketones every 4–6 hours.</li>
+            </ul>
+
+            <h3>Hyperosmolar Hyperglycemic State (HHS)</h3>
+            <ul>
+                <li><strong>Fluid resuscitation:</strong> Even more aggressive than DKA—1–2 L of 0.9% saline in the first hour, then 250–500 mL/h. Total fluid deficit is often 8–12 L.</li>
+                <li><strong>Insulin:</strong> 0.1 U/kg/hour IV. Insulin requirements are often lower than in DKA; target glucose drop of 50–75 mg/dL per hour.</li>
+                <li><strong>Potassium:</strong> Replace as per DKA protocol.</li>
+                <li><strong>VTE prophylaxis:</strong> HHS is highly prothrombotic; use prophylactic anticoagulation.</li>
+            </ul>
+
+            <h3>Severe Hypoglycaemia</h3>
+            <ul>
+                <li><strong>Immediate:</strong> 50 mL of 50% dextrose IV (or 1 mg glucagon IM/SC if IV access is not available).</li>
+                <li><strong>Maintenance:</strong> After recovery, a glucose infusion (10% dextrose) should be started to prevent recurrence.</li>
+                <li><strong>Identify the cause:</strong> Review medications, renal function, liver disease, and nutritional status.</li>
+            </ul>
+
+            <h3>Thyroid Storm</h3>
+            <ul>
+                <li><strong>Antithyroid drugs:</strong> Propylthiouracil (PTU) 500–1000 mg loading, then 250–500 mg every 4 hours; or methimazole 60–80 mg daily.</li>
+                <li><strong>β-blockade:</strong> Propranolol 60–80 mg every 4–6 hours (IV or oral) to control tachycardia and tremor.</li>
+                <li><strong>Iodine:</strong> Potassium iodide (SSKI) 5 drops every 6 hours or Lugol’s solution, <em>at least 1 hour after PTU</em> to prevent iodine-induced hormone synthesis.</li>
+                <li><strong>Corticosteroids:</strong> Hydrocortisone 100 mg IV every 8 hours to reduce peripheral conversion of T4 to T3 and treat relative adrenal insufficiency.</li>
+                <li><strong>Supportive:</strong> Cooling, IV fluids, and treatment of the precipitating cause (e.g., antibiotics for infection).</li>
+            </ul>
+
+            <h3>Myxedema Coma</h3>
+            <ul>
+                <li><strong>Levothyroxine (T4):</strong> 200–500 µg IV loading dose, then 50–100 µg daily IV.</li>
+                <li><strong>Liothyronine (T3):</strong> 5–20 µg IV loading, then 5–10 µg every 8 hours (in severe cases with cardiovascular instability).</li>
+                <li><strong>Corticosteroids:</strong> Hydrocortisone 50–100 mg IV every 6 hours until adrenal insufficiency is excluded.</li>
+                <li><strong>Supportive:</strong> Passive rewarming, IV fluids, respiratory support, and treatment of the underlying precipitant.</li>
+            </ul>
+
+            <h3>Adrenal Crisis</h3>
+            <ul>
+                <li><strong>Hydrocortisone:</strong> 100 mg IV bolus, then 100 mg IV every 6–8 hours (or 50 mg every 6 hours in less severe cases).</li>
+                <li><strong>Fluid resuscitation:</strong> 0.9% saline 1–2 L rapidly, then continue until haemodynamic stability is achieved.</li>
+                <li><strong>Mineralocorticoid:</strong> Fludrocortisone 0.1 mg daily orally when oral intake resumes (hydrocortisone has some mineralocorticoid effect, but fludrocortisone may be needed).</li>
+                <li><strong>Correct hypoglycaemia:</strong> 50% dextrose if glucose is low.</li>
+            </ul>
+
+            <h3>Hypercalcaemic Crisis</h3>
+            <ul>
+                <li><strong>IV fluids:</strong> 0.9% saline at 200–500 mL/h, depending on cardiovascular status, to promote renal calcium excretion.</li>
+                <li><strong>Loop diuretics:</strong> Furosemide 20–40 mg IV after adequate hydration (do not use before volume repletion).</li>
+                <li><strong>Calcitonin:</strong> 4 U/kg SC or IM every 12 hours—rapid but short-acting.</li>
+                <li><strong>Bisphosphonates:</strong> IV pamidronate 60–90 mg or zoledronic acid 4 mg (takes 2–4 days for full effect).</li>
+                <li><strong>Steroids:</strong> If hypercalcaemia is due to granulomatous disease or haematological malignancy, consider prednisone 20–60 mg/day.</li>
+            </ul>
+
+            <h3>Pituitary Apoplexy</h3>
+            <ul>
+                <li><strong>Corticosteroids:</strong> Hydrocortisone 100 mg IV immediately (do not wait for imaging).</li>
+                <li><strong>Fluids:</strong> IV fluids to correct dehydration and hypotension.</li>
+                <li><strong>Thyroid hormone:</strong> After starting steroids, consider levothyroxine if hypothyroidism is confirmed.</li>
+                <li><strong>Surgery:</strong> Transsphenoidal decompression is indicated if there is significant visual field defect, progressive cranial nerve palsy, or deteriorating consciousness.</li>
+            </ul>
+        </section>
+
+        <!-- ===== ENDOCRINE EMERGENCIES BOX ===== -->
+        <section>
+            <h2>Endocrine Emergencies at a Glance</h2>
+            <div class="emergency-box">
+                <strong>DKA:</strong> High glucose + acidosis + ketones → IV fluids, insulin, potassium, monitor.<br>
+                <strong>HHS:</strong> Very high glucose + high osmolality + minimal ketosis → IV fluids, insulin, thromboprophylaxis.<br>
+                <strong>Severe Hypoglycaemia:</strong> Low glucose + neuroglycopenia → IV dextrose, glucagon, identify cause.<br>
+                <strong>Thyroid Storm:</strong> Fever + tachycardia + agitation + goitre → PTU, propranolol, iodine, steroids.<br>
+                <strong>Myxedema Coma:</strong> Hypothermia + bradycardia + hypotension + hypothyroidism → IV T4/T3, steroids, rewarming.<br>
+                <strong>Adrenal Crisis:</strong> Hypotension + hyponatraemia + hyperkalaemia + hypoglycaemia → hydrocortisone, fluids, monitor.<br>
+                <strong>Hypercalcaemic Crisis:</strong> Confusion + dehydration + high calcium → IV fluids, diuretics, calcitonin, bisphosphonates.<br>
+                <strong>Pituitary Apoplexy:</strong> Sudden headache + visual loss + ophthalmoplegia → steroids, imaging, surgical consultation.
+            </div>
+        </section>
+
+        <!-- ===== COMPLICATIONS ===== -->
+        <section>
+            <h2>Complications</h2>
+            <ul>
+                <li><strong>DKA/HHS:</strong> Cerebral oedema (especially in children), acute kidney injury, arrhythmias (hypokalaemia/hyperkalaemia), aspiration pneumonia, thrombosis.</li>
+                <li><strong>Severe Hypoglycaemia:</strong> Seizures, permanent neurological deficit, cardiac arrhythmias, falls/injuries.</li>
+                <li><strong>Thyroid Storm:</strong> Cardiac arrest, heart failure, hepatic failure, disseminated intravascular coagulation (DIC).</li>
+                <li><strong>Myxedema Coma:</strong> Respiratory failure, cardiac arrest, hypothermia-related coagulopathy, ileus.</li>
+                <li><strong>Adrenal Crisis:</strong> Refractory shock, multi-organ failure, death if untreated.</li>
+                <li><strong>Hypercalcaemic Crisis:</strong> Acute kidney injury, cardiac arrhythmias (ventricular fibrillation), coma.</li>
+                <li><strong>Pituitary Apoplexy:</strong> Permanent visual loss, pan-hypopituitarism, diabetes insipidus, death.</li>
+            </ul>
+            <p>Prevention of complications requires early recognition, aggressive treatment, and meticulous monitoring.</p>
+        </section>
+
+        <!-- ===== PROGNOSIS ===== -->
+        <section>
+            <h2>Prognosis</h2>
+            <p>With prompt and appropriate treatment, most endocrine emergencies carry a favourable prognosis:</p>
+            <ul>
+                <li><strong>DKA:</strong> Mortality &lt;5% in young patients, rising to 10–15% in elderly or those with comorbidities.</li>
+                <li><strong>HHS:</strong> Mortality 10–15%—higher than DKA due to older age and more comorbidities.</li>
+                <li><strong>Severe Hypoglycaemia:</strong> Usually reversible; however, severe or prolonged episodes may cause permanent neurological damage.</li>
+                <li><strong>Thyroid Storm:</strong> Mortality 10–30% without treatment, dropping to &lt;5% with aggressive therapy.</li>
+                <li><strong>Myxedema Coma:</strong> Mortality 20–50%—early recognition and treatment are critical.</li>
+                <li><strong>Adrenal Crisis:</strong> Mortality 5–10% with prompt treatment; higher in septic patients.</li>
+                <li><strong>Hypercalcaemic Crisis:</strong> Mortality ~5–10% if treated early; higher if severe renal failure or arrhythmias are present.</li>
+                <li><strong>Pituitary Apoplexy:</strong> Good outcomes with timely steroids and decompression; permanent visual field defects occur in ~30%.</li>
+            </ul>
+        </section>
+
+        <!-- ===== COMMON PITFALLS ===== -->
+        <section>
+            <h2>Common Pitfalls</h2>
+            <div class="pitfalls-box">
+                <strong>Diagnostic Pitfalls:</strong>
+                <ul>
+                    <li>Missing the diagnosis of adrenal crisis because the patient is not hyperpigmented (secondary adrenal insufficiency).</li>
+                    <li>Failing to recognise HHS in an elderly patient with confusion and mild hyperglycaemia—check osmolality.</li>
+                    <li>Assuming that a patient with DKA who is improving can be transitioned to SC insulin too early—wait for acidosis to resolve.</li>
+                    <li>Not checking for hypoglycaemia in a patient with altered mental status because they are known to be diabetic with high glucose—always check.</li>
+                    <li>Delaying steroids in suspected adrenal crisis while waiting for confirmatory tests.</li>
+                </ul>
+                <strong>Therapeutic Pitfalls:</strong>
+                <ul>
+                    <li>Giving IV fluids too rapidly in DKA/HHS, which can precipitate cerebral oedema (especially in children).</li>
+                    <li>Not replacing potassium adequately in DKA—hypokalaemia can be fatal.</li>
+                    <li>Using iodine before PTU in thyroid storm—this can exacerbate hormone synthesis.</li>
+                    <li>Not starting VTE prophylaxis in HHS—these patients are at high risk of thrombosis.</li>
+                    <li>Failing to treat the precipitating cause (e.g., infection, MI, stroke) in any endocrine emergency.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== CLINICAL PEARLS ===== -->
+        <section>
+            <h2>Clinical Pearls: Bedside Wisdom</h2>
+            <div class="clinical-pearl">
+                <strong>Pearl 1:</strong> In any patient with DKA and abdominal pain, <em>do not assume it is surgical</em> until DKA is treated and the pain persists. The pain often resolves with insulin and fluids.
+            </div>
+            <div class="clinical-pearl">
+                <strong>Pearl 2:</strong> When treating severe hypoglycaemia, <em>do not stop at one IV push</em>—start a glucose infusion to maintain normoglycaemia and prevent rebound hypoglycaemia.
+            </div>
+            <div class="clinical-pearl">
+                <strong>Pearl 3:</strong> In thyroid storm, <em>propranolol is your friend</em>—it not only controls tachycardia but also blocks peripheral conversion of T4 to T3.
+            </div>
+            <div class="clinical-pearl">
+                <strong>Pearl 4:</strong> For myxedema coma, <em>never give thyroid hormone before steroids</em> if you suspect adrenal insufficiency—this can precipitate a lethal adrenal crisis.
+            </div>
+            <div class="clinical-pearl">
+                <strong>Pearl 5:</strong> In hypercalcaemic crisis, <em>do not use furosemide until the patient is adequately volume repleted</em>—otherwise you will worsen dehydration and hypercalcaemia.
+            </div>
+            <div class="clinical-pearl">
+                <strong>Pearl 6:</strong> Pituitary apoplexy is a neurosurgical emergency—<em>do not wait for MRI if there is visual compromise</em>. Clinical suspicion and CT are enough to initiate steroids and call the surgeon.
+            </div>
+        </section>
+
+        <!-- ===== ALGORITHM ===== -->
+        <section>
+            <h2>Stepwise Clinical Algorithm: Endocrine Emergency Triage</h2>
+            <div class="algorithm-flow">
+                <div class="flow-step">
+                    <span class="step-num">1</span>
+                    <span class="step-content"><strong>ABCs &amp; Fingerstick Glucose</strong> — Secure airway, give oxygen, obtain IV access. Check glucose immediately.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">2</span>
+                    <span class="step-content"><strong>Glucose &lt; 70 mg/dL?</strong> — If yes, give 50% dextrose IV and start glucose infusion. Diagnose and treat the underlying cause.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">3</span>
+                    <span class="step-content"><strong>Glucose &gt; 250 mg/dL + Ketones + pH &lt; 7.30?</strong> — DKA. Start fluids, insulin, potassium.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">4</span>
+                    <span class="step-content"><strong>Glucose &gt; 600 mg/dL + Osmolality &gt; 320 + No significant ketosis?</strong> — HHS. Aggressive fluids, insulin, VTE prophylaxis.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">5</span>
+                    <span class="step-content"><strong>Fever + Tachycardia + Agitation + Goitre + Ophthalmopathy?</strong> — Thyroid Storm. PTU, propranolol, iodine, steroids.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">6</span>
+                    <span class="step-content"><strong>Hypothermia + Bradycardia + Hypotension + Oedema + Delayed Reflexes?</strong> — Myxedema Coma. IV T4/T3, steroids, rewarming.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">7</span>
+                    <span class="step-content"><strong>Hypotension + Hyponatraemia + Hyperkalaemia + Hypoglycaemia + Pigmentation?</strong> — Adrenal Crisis. IV hydrocortisone, fluids, monitor.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">8</span>
+                    <span class="step-content"><strong>Confusion + Dehydration + Serum Calcium &gt; 14 mg/dL + ECG changes?</strong> — Hypercalcaemic Crisis. IV fluids, diuretics, calcitonin, bisphosphonates.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">9</span>
+                    <span class="step-content"><strong>Sudden Headache + Visual Loss + Ophthalmoplegia + Hypotension?</strong> — Pituitary Apoplexy. IV steroids, urgent imaging, neurosurgery referral.</span>
+                </div>
+                <div class="flow-arrow">↓</div>
+                <div class="flow-step">
+                    <span class="step-num">10</span>
+                    <span class="step-content"><strong>Admit to ICU/HDU</strong> — All endocrine emergencies require close monitoring; seek endocrinology consultation early.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TAKE-HOME MESSAGES ===== -->
+        <section>
+            <h2>Take-Home Messages</h2>
+            <div class="take-home-box">
+                <ul>
+                    <li><strong>Think endocrine</strong> in any patient with unexplained altered mental status, shock, or electrolyte disturbance.</li>
+                    <li><strong>Check a fingerstick glucose</strong> in every patient with altered consciousness—it is quick, cheap, and life-saving.</li>
+                    <li><strong>Do not delay steroids</strong> if adrenal crisis is suspected—hydrocortisone is safe and can be life-saving.</li>
+                    <li><strong>DKA and HHS are fluid emergencies first</strong>—rehydrate before insulin in HHS, and start fluids immediately in DKA.</li>
+                    <li><strong>Thyroid storm is a clinical diagnosis</strong>—do not wait for thyroid function tests to start treatment if the presentation is classic.</li>
+                    <li><strong>Myxedema coma requires thyroid hormone and steroids</strong>—and always give steroids first.</li>
+                    <li><strong>Hypercalcaemic crisis needs aggressive hydration</strong>—fluids are the cornerstone, with bisphosphonates for definitive control.</li>
+                    <li><strong>Pituitary apoplexy is a neurosurgical emergency</strong>—steroids first, then imaging, then surgery if indicated.</li>
+                    <li><strong>Always look for the precipitating cause</strong>—infection, ischaemia, trauma, or medication change—and treat it.</li>
+                    <li><strong>Involve the endocrinology team early</strong>—these are complex patients who benefit from specialist input.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== REFERENCES ===== -->
+        <section>
+            <h2>References and Further Reading</h2>
+            <div class="card">
+                <ul>
+                    <li><strong>American Diabetes Association.</strong> Standards of Medical Care in Diabetes—2024. Diabetes Care. 2024;47(Suppl 1).</li>
+                    <li><strong>Burch HB, Wartofsky L.</strong> Life-threatening thyrotoxicosis: thyroid storm. Endocrinol Metab Clin North Am. 1993;22(2):263–277.</li>
+                    <li><strong>Bornstein SR, et al.</strong> Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101(2):364–389.</li>
+                    <li><strong>Bilezikian JP, et al.</strong> Hypercalcaemia: a clinical review. Lancet. 2021;397(10277):1049–1062.</li>
+                    <li><strong>Benvenga S, et al.</strong> Pituitary apoplexy: a comprehensive review. Endocrine. 2017;56(2):247–255.</li>
+                    <li><strong>Kitabchi AE, et al.</strong> Diabetic ketoacidosis and hyperglycemic hyperosmolar state in adults. Endotext. 2023.</li>
+                    <li><strong>Wiersinga WM, et al.</strong> 2016 American Thyroid Association guidelines for the management of thyrotoxicosis. Thyroid. 2016;26(10):1343–1421.</li>
+                    <li><strong>Dhatariya K, et al.</strong> Management of diabetes and hyperglycaemia in hospital. Diabetes Med. 2021;38(9):e14654.</li>
+                </ul>
+                <p class="text-muted text-small" style="margin-top: 12px;">All guidelines and landmark studies accessed via PubMed and Endocrine Society repositories. Clinical practice should always be guided by local protocols and patient-specific factors.</p>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="series-footer">
+            <div class="footer-brand">Dr. Hamid Fazal · Clinical Endocrinology &amp; Metabolic Medicine Series</div>
+            <p style="margin: 8px 0 0; font-size: 0.9rem;">
+                Understanding Hormonal and Metabolic Disorders Through Clinical Reasoning, Evidence, and Compassionate Care
+            </p>
+            <p style="margin: 12px 0 0; font-size: 0.8rem; color: #5a7a8a;">
+                &copy; 2026 · All content for educational purposes · GitHub Pages
+            </p>
+        </footer>
+
+    </div>
+    <!-- container end -->
+</body>
+</html>
